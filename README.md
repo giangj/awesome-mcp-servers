@@ -235,6 +235,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://framerusercontent.com/images/0Bw7GwbNXUBxOAp9pyM0VPOlphg.png" height="14" /> [Skyvern](https://github.com/Skyvern-AI/skyvern/tree/main/integrations/mcp) - MCP to let Claude or your own LLM control your browser
 - <img src="https://searx.space/favicon.png" height="14" /> [Ihor-Sokoliuk/MCP-SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - A Model Context Protocol Server for [SearXNG](https://docs.searxng.org)
 - <img src="https://pragmar.com/media/static/images/mcp-server-webcrawl/favicon.png" height="14" /> [mcp-server-webcrawl](https://github.com/pragmar/mcp-server-webcrawl) - Advanced search and retrieval for web crawler data. Supports WARC, wget, Katana, SiteOne, and InterroBot crawlers.
+- <img src="https://blog.apify.com/content/images/2025/02/Apify_logo.png" height="14"/> [AI Website Intelligence & llms.txt Auditor](https://github.com/giangj/apify-mcp-site-intel) - Lightweight HTTP/Cheerio MCP server and Apify Actor for AI-readiness audits (`llms.txt`, `robots.txt` AI crawlers, JSON-LD), clean RAG Markdown extraction, and B2B tech-stack signals.
 
 <br />
 
